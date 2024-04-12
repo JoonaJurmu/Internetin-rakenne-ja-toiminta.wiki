@@ -8,3 +8,6 @@ Käsite ei määritä varsinaista toteutustapaa vaan palvelut voidaan toteuttaa 
 
 ## Pilvipalvelut voidaan jakaa kolmeen pääluokkaan:
 1. SaaS(Software as a service): Tällä muodolla sovellukset tarjotaan verkon kautta joihin käyttäjä pääsee käsiksi sovelluksilla selaimen tai sovelluksen avulla ilman että heidän tarvitsee asentaa niitä omille laitteilleen. Yleisimpinä esimerkkeinä SaaS-palveluista ovat Google Docs ja Microsoft office 365.
+
+2. PaaS(Platform as a service): PaaS tarjoaa kehittäjille ja organisaatioille kehitysalustoja ja työkaluja sovellusten kehittämiseen, testaamiseen ja julkaisemiseen pilvessä. Tämän avulla kehittäjien ei tarvitse huolehtia oman infrastruktuurin rakentamisesta ja antaa heille mahdollisuuden keskittyä enemmän sovellusten kehittämiseen. Esimerkkejä PaaS-palveluista ovat Google App Engine, Microsoft Azure sekä Google Cloud Platform.
+
