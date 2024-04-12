@@ -6,6 +6,5 @@ Pilvipalvelu kuvaa uudenlaista tietoteknistä palveluiden käyttämisen, tuottam
 Käsite "pilvi" on kielikuva, jolla viitataan internetiin siten kuin se usein esitetään tietoverkkojen kaaviokuvissa, sekä abstraktiona monimutkaiselle infrastruktuurille, jonka se verhoaa. 
 Käsite ei määritä varsinaista toteutustapaa vaan palvelut voidaan toteuttaa asiakaskohtaisilla virtuaalikoneilla tai säiliöinnillä erillisten tietokoneiden sijaan.
 
-Pilvipalvelut voidaan jakaa kolmeen pääluokkaan:
+##Pilvipalvelut voidaan jakaa kolmeen pääluokkaan:
 1. SaaS(Software as a service): Tällä muodolla sovellukset tarjotaan verkon kautta joihin käyttäjä pääsee käsiksi sovelluksilla selaimen tai sovelluksen avulla ilman että heidän tarvitsee asentaa niitä omille laitteilleen. Yleisimpinä esimerkkeinä SaaS-palveluista ovat Google Docs ja Microsoft office 365.
-
