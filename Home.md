@@ -1,0 +1,5 @@
+# Pilvipalvelut sekä niiden toiminta
+
+Pilvipalveluiden toiminta perustuu usein suuriin datakeskuksiin, joissa on satoja tai jopa tuhansia palvelimia ja massiivisia tallennusjärjestelmiä. Käsite pilvipalvelu tarkoittaa oman tietoteknisen infrastruktuurin rakentamisen ja omistamisen sijaan sen vuokraamista palvelun tarjoajalta. Pilvipalvelu kuvaa uudenlaista tietoteknistä palveluiden käyttämisen, tuottamisen ja toimittamisen mallia.
+Käsite "pilvi" on kielikuva, jolla viitataan internetiin siten kuin se usein esitetään tietoverkkojen kaaviokuvissa, sekä abstraktiona monimutkaiselle infrastruktuurille, jonka se verhoaa. Käsite ei määritä varsinaista toteutustapaa vaan palvelut voidaan toteuttaa asiakaskohtaisilla virtuaalikoneilla tai säiliöinnillä erillisten tietokoneiden sijaan.
+
