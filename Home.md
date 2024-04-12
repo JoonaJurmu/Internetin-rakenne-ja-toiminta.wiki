@@ -32,4 +32,4 @@ Jokaisella isoimmilla pilvipalveluiden tarjoajalla on ympäri maailman datakesku
 Pilvipalveluista yrityskäyttöön sekä sovelluskehitykseen on suunnattu Google Cloud Platform sekä Microsoft Azure, kun taas Apple icloud tukee enemmän applen omaa ekosysteemiä sekä on enemmän käyttäjäystävällisempi. 
 
 Apple icloud onkin pääösin tarkoitettu vain tallennus-, synkronointi- ja varmuuskopiointityökaluksi applen omien tuotteiden välillä. 
-Microsoft Azure sekä Google Cloud Platform tarjoavat molemmat laajan valikoiman pilvipalveluita ja resursseja sovellusten kehittämiseen, testaamiseen ja käyttöönottoon ilman että yritysten tulee omistaa tai ylläpitää omia fyysisia infrastruktuureja
+Microsoft Azure sekä Google Cloud Platform tarjoavat molemmat laajan valikoiman pilvipalveluita ja resursseja sovellusten kehittämiseen, testaamiseen ja käyttöönottoon ilman että yritysten tulee omistaa tai ylläpitää omia fyysisia infrastruktuureja.
