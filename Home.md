@@ -32,6 +32,6 @@ Jokaisella isoimmilla pilvipalveluiden tarjoajalla on ympäri maailman datakesku
 Pilvipalveluista yrityskäyttöön sekä sovelluskehitykseen on suunnattu Google Cloud Platform, Amazon web services sekä Microsoft Azure, kun taas Apple icloud tukee enemmän applen omaa ekosysteemiä sekä on enemmän käyttäjäystävällisempi. 
 
 Apple icloud onkin pääösin tarkoitettu vain tallennus-, synkronointi- ja varmuuskopiointityökaluksi applen omien tuotteiden välillä. 
-Microsoft Azure, Amazon web services ja Google Cloud Platform tarjoavat molemmat laajan valikoiman pilvipalveluita ja resursseja sovellusten kehittämiseen, testaamiseen ja käyttöönottoon ilman että yritysten tulee omistaa tai ylläpitää omia fyysisia infrastruktuureja.
+Microsoft Azure, Amazon web services ja Google Cloud Platform tarjoavat kaikki laajan valikoiman pilvipalveluita ja resursseja sovellusten kehittämiseen, testaamiseen ja käyttöönottoon ilman että yritysten tulee omistaa tai ylläpitää omia fyysisia infrastruktuureja.
 
 Amazon Web Services on pilvipalvelutarjoajista isoin kattaen koko maailman pilvipalveluista 31%. Toisena pilvipalveluiden tarjoana on Microsoft kattaen 24% sekä kolmantena Google kattaen 11%.
