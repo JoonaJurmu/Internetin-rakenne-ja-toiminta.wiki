@@ -14,7 +14,7 @@ Käsite ei määritä varsinaista toteutustapaa vaan palvelut voidaan toteuttaa 
 
 3. IaaS(Infrastructure as a Service): IaaS puolestaan tarjoaa virtuaalisia tietokoneita, tallennustilaa ja muita infrastruktuuriresursseja pilvessä. Tällä tavalla organisaatiot saavat mahdollisuuden vuokrata tietotekniikan infrastruktuuria tarpeen mukaan sen sijaan että ne omistaisivat ja ylläpitäisivät omia fyysisiä palvelimia. Esimerkkejä IaaS-palveluista ovat Amazon Web Services(AWS) sekä Microsoft Azure.
 
-## Pilvipalveluiden toinen erottava tekijä on se, miten sitä käytetään. Tähän kysymykseen on kolme vastausvaihtoehtoa: 
+### Pilvipalveluiden toinen erottava tekijä on se, miten sitä käytetään. Tähän kysymykseen on kolme vastausvaihtoehtoa: 
 
 1. Julkinen pilvi: Jos kyseessä on kolmannen osapuolen useille organisaatioille internetin välityksellä tarjoama palvelu, puhutaan julkisesta pilvestä.
 
