@@ -24,3 +24,5 @@ Käsite ei määritä varsinaista toteutustapaa vaan palvelut voidaan toteuttaa 
 
 Pilvipalveluita tarjoavat yritykset panostavat valtavasti resursseja ja kehittäjien työpanosta pilven turvallisuuteen, joten tietoturva on yksi pilvipalveluiden tärkeimmistä ominaisuuksista. Esimerkiksi Microsoft käyttää vuodessa yli miljardi dollaria asiakasdatan suojeluun ja kyberuhkien ehkäisyyn.
 Pilvipalveluissa tiedostot ovat virtuaalipalvelimilla, joten yhden palvelimen kaatuminen ei estä käyttäjää pääsemästä tiedostoihinsa käsiksi tai tarkoita sitä, että tiedostot häviäisivät kokonaan. Fyysisissä palvelimissa kuten kovalevyissä on riskinä tietojen menetys laitteen vahingoittuessa.
+
+## Pilvipalveluntarjoajat
