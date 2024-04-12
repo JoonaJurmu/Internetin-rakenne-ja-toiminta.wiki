@@ -29,7 +29,7 @@ Pilvipalveluissa tiedostot ovat virtuaalipalvelimilla, joten yhden palvelimen ka
 
 Pilvipalveluiden tarjoajia on useita mutta yleisimpinä ovat Google Cloud Platform(GCP), Amazon web services(AWS), Microsoft Azure sekä Applen Icloud. Kaikki nämä tarjoavat laajan valikoiman pilvipalveluita, kuten laskenta-, tallennus-, tietokanta-, analytiikka-, tekoäly- ja kehitystyökaluja. 
 Jokaisella isoimmilla pilvipalveluiden tarjoajalla on ympäri maailman datakeskuksia jotka tarjoavat kattavan infrastruktuurin pilvipalveluiden tarjoamiseen asiakkaille. 
-Pilvipalveluista yrityskäyttöön sekä sovelluskehitykseen on suunnattu Google Cloud Platform sekä Microsoft Azure, kun taas Apple icloud tukee enemmän applen omaa ekosysteemiä sekä on enemmän käyttäjäystävällisempi. 
+Pilvipalveluista yrityskäyttöön sekä sovelluskehitykseen on suunnattu Google Cloud Platform, Amazon web services sekä Microsoft Azure, kun taas Apple icloud tukee enemmän applen omaa ekosysteemiä sekä on enemmän käyttäjäystävällisempi. 
 
 Apple icloud onkin pääösin tarkoitettu vain tallennus-, synkronointi- ja varmuuskopiointityökaluksi applen omien tuotteiden välillä. 
 Microsoft Azure, Amazon web services ja Google Cloud Platform tarjoavat molemmat laajan valikoiman pilvipalveluita ja resursseja sovellusten kehittämiseen, testaamiseen ja käyttöönottoon ilman että yritysten tulee omistaa tai ylläpitää omia fyysisia infrastruktuureja.
