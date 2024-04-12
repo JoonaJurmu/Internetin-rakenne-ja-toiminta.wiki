@@ -21,3 +21,4 @@ Käsite ei määritä varsinaista toteutustapaa vaan palvelut voidaan toteuttaa 
 2. Yksityinen pilvi: Palveluja, jotka on rakennettu vain tietyn organisaation käyttöön. Palvelun käyttö on tarkoin rajattu määritellyille käyttäjille, ja sen käyttämät palvelimet ja tietokannat sijaitsevat käyttäjäorganisaation omassa verkossa.
 
 3. Hybridipilvi: Jotkut organisaation käyttävät kriittisiin toimintoihinsa yksityisen pilven ratkaisuja mutta hyödyntävät myös julkisen pilven palveluita.
+
